@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html> 
+        <title>Google Fonts Typography Hierarchy</title> 
+        <head> 
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,
+wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" 
+rel="stylesheet">
+<style> 
+.roboto-mono-a{
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+} 
+
+.roboto-a{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} 
+:root {
+    --base-size: 16px; 
+    --ratio: 1.25;        
+
+            --s-h4: 1.25rem;             
+            --s-h3: 1.563rem;         
+            --s-h2: 1.953rem;           
+            --s-h1: 2.441rem;         
+
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            --text-color: #333;
+            --accent-color: #555;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-color);
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            font-size: var(--base-size); 
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+
+        h1 { font-size: var(--s-h1); }
+        h2 { font-size: var(--s-h2); }
+        h3 { font-size: var(--s-h3); }
+        h4 { font-size: var(--s-h4); }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+
+        .strong-text {
+            font-weight: 700; 
+            color: #000;
+        }
+
+
+        .pull-quote {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-style: italic;
+            border-left: 4px solid #ccc;
+            padding: 1rem 2rem;
+            margin: 2rem 0;
+            color: var(--accent-color);
+            background-color: #f9f9f9; 
+            color: violet;
+        }
+
+        .pull-quote cite {
+            display: block;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            font-style: normal;
+            margin-top: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+</style>
+        </head>
+<body>
+   <article>
+        <h1>Main Article Title</h1>
+        <p class="subtitle">Article subtitle or introduction</p>
+        
+        <p>First paragraph of content...</p>
+        
+        <h2>First Section Heading</h2>
+        <p>More content...</p>
+        
+        <blockquote class="pull-quote">
+            This is an important pull quote from the article
+        </blockquote>
+        
+        <h3>Subsection Heading</h3>
+        <p>Additional content...</p>
+        
+        <h4>Minor Heading</h4>
+        <p>Final content section...</p>
+    </article>
+</body>
+</html>
